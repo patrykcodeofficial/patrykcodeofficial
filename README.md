@@ -9,4 +9,4 @@ Software & AI Engineer focused on **Python**, **TypeScript**, **React**,  **Fast
 
 
 #### Core Stack
-`Python` · `TypeScript` · `React` · `FastAPI` · `LangGraph` · `Next.js` · `PostgreSQL (pgvector)` · `SQLite` · `MCP` · `Docker` · `Azure`
+`Python` · `TypeScript` · `React` · `FastAPI`· `Next.js` · `PostgreSQL` · `Docker` · `Azure`
